@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Monika Neel 👋
 
-<!--
-**monika2307-gif/monika2307-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Data Science & Analytics
 
-Here are some ideas to get you started:
+I'm passionate about working with data, solving problems, and transforming raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Currently focusing on improving my technical and analytical skills.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Data Visualization:** Power BI, Matplotlib, Seaborn
+- **Statistics:** Descriptive & Inferential Statistics
+- **Machine Learning:** Scikit-learn
+- **Deep Learning:** ANN, CNN
+
+### 📂 What You'll Find Here
+
+- Python practice and problem-solving
+- SQL queries and LeetCode solutions
+- Data Analytics projects
+- Machine Learning projects
+- Power BI dashboards
+
+### 🎯 Career Goal
+
+To start my career as a Data Analyst and continuously grow in the field of Data Science and Analytics.
+
+### 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/monika2307-gif)
+- LinkedIn: [Add your LinkedIn URL here]
+- Email: [Add your professional email here]
