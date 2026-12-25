@@ -32,3 +32,15 @@ To start my career as a Data Analyst and continuously grow in the field of Data 
 - GitHub: https://github.com/monika2307-gif
 - LinkedIn: www.linkedin.com/in/monika-neel-923623283
 - Email: monikaneel1515@gmail.com
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=monika2307-gif&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=monika2307-gif&layout=compact&theme=tokyonight)
+
+### 🔥 Coding Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=monika2307-gif&theme=tokyonight)
