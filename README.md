@@ -29,6 +29,6 @@ To start my career as a Data Analyst and continuously grow in the field of Data 
 
 ### 📫 Connect With Me
 
-- GitHub: [My GitHub Profile](https://github.com/monika2307-gif)
-- LinkedIn: [Add your LinkedIn URL here]
-- Email: [Add your professional email here]
+- GitHub: https://github.com/monika2307-gif
+- LinkedIn: www.linkedin.com/in/monika-neel-923623283
+- Email: monikaneel1515@gmail.com
